@@ -213,7 +213,7 @@ def _build_reaction_response(  # noqa: C901
 
     Each served slot gets ``reference`` and ``curve``: the setpoint per deviation from the reference, as ``[deviation, setpoint]`` pairs with ascending deviations (see :ref:`reaction_rules`).
     A slot where the device does not react gets a flat curve at the served value.
-/this is a change to test the gitflow there is no need for it what so ever/
+/this a hot fix by applying this fix this part is going tb all right /
     The curves are stored at the scheduling resolution, while the values are served at the sensor's resolution.
     Per served slot, the curves whose slots overlap it are gathered.
     Where they all agree (the same reference and the same curve) and the curve gives the served value at zero deviation, that curve is served,
